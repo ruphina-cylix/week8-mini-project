@@ -10,6 +10,10 @@ const browser = await chromium.launch({ channel: 'chrome', headless: true })
 try {
   const desktop = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 })
   const page = await desktop.newPage()
+  const consoleErrors = []
+  page.on('console', (message) => {
+    if (message.type() === 'error') consoleErrors.push(message.text())
+  })
   await page.goto(baseUrl)
   await page.getByRole('heading', { name: 'Shop all products' }).waitFor()
   if (await page.locator('[data-slot="card"]').count() !== 6) throw new Error('Expected six product cards')
@@ -46,6 +50,9 @@ try {
 
   const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 })
   const mobilePage = await mobile.newPage()
+  mobilePage.on('console', (message) => {
+    if (message.type() === 'error') consoleErrors.push(message.text())
+  })
   await mobilePage.goto(baseUrl)
   await mobilePage.getByRole('heading', { name: 'Shop all products' }).waitFor()
   await mobilePage.screenshot({ path: 'screenshots/mobile-product-listing.png', fullPage: true })
@@ -66,6 +73,7 @@ try {
     throw new Error('Mobile cart has horizontal overflow')
   }
   await mobile.close()
+  if (consoleErrors.length > 0) throw new Error(`Browser console errors: ${consoleErrors.join('; ')}`)
   console.log('All page, cart, persistence, and mobile checks passed. Screenshots saved.')
 } finally {
   await browser.close()

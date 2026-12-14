@@ -22,7 +22,7 @@ export function ProductListing() {
           <span className="text-xs font-bold uppercase tracking-[0.25em] text-primary">{shop.eyebrow}</span>
           <h1 className="mt-5 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">{shop.headline}</h1>
           <p className="mt-5 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">{shop.description}</p>
-          <Button size="lg" className="mt-8" render={<a href="#products" />}>
+          <Button size="lg" className="mt-8" nativeButton={false} render={<a href="#products" />}>
             Explore products
           </Button>
         </div>
