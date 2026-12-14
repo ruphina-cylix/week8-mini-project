@@ -75,7 +75,7 @@ With the development server running and Google Chrome installed, `npm run verify
 
 The product illustrations are local SVG files in `public/products/`.
 
-## What I Learned
+## How the Code Works
 
 - **Components** are reusable pieces of a React page. The same product card appears on the listing and detail pages.
 - **Interfaces** describe what information a product and cart item must contain. TypeScript checks these shapes before the app builds.
