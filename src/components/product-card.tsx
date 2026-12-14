@@ -15,12 +15,12 @@ export function ProductCard({ product }: ProductCardProps) {
   const addItem = useCartStore((state) => state.addItem)
 
   return (
-    <Card className="gap-0 overflow-hidden p-0 transition-shadow hover:shadow-lg">
+    <Card className="gap-0 overflow-hidden rounded-sm p-0 shadow-none">
       <Link to={`/products/${product.id}`} className="group relative block aspect-[4/3] overflow-hidden" aria-label={`View ${product.name}`}>
         <img
           src={product.image}
           alt={product.name}
-          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          className="h-full w-full object-cover saturate-50"
         />
         {product.badge && <Badge className="absolute left-4 top-4">{product.badge}</Badge>}
       </Link>

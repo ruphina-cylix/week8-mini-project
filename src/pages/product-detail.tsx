@@ -30,8 +30,8 @@ export function ProductDetail() {
         <ArrowLeft className="size-4" aria-hidden="true" /> Back to shop
       </Link>
       <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-16">
-        <div className="overflow-hidden rounded-2xl bg-muted">
-          <img src={product.image} alt={product.name} className="aspect-square h-full w-full object-cover" />
+        <div className="overflow-hidden rounded-sm border bg-muted">
+          <img src={product.image} alt={product.name} className="aspect-square h-full w-full object-cover saturate-50" />
         </div>
         <div className="flex flex-col justify-center">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">{product.category}</p>

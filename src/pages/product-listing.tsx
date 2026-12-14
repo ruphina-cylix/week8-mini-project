@@ -17,10 +17,10 @@ export function ProductListing() {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-accent via-background to-secondary">
-        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-          <span className="text-xs font-bold uppercase tracking-[0.25em] text-primary">{shop.eyebrow}</span>
-          <h1 className="mt-5 max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">{shop.headline}</h1>
+      <section className="border-b bg-muted">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+          <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">{shop.eyebrow}</span>
+          <h1 className="mt-4 max-w-3xl text-4xl font-bold sm:text-5xl">{shop.headline}</h1>
           <p className="mt-5 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">{shop.description}</p>
           <Button size="lg" className="mt-8" nativeButton={false} render={<a href="#products" />}>
             Explore products

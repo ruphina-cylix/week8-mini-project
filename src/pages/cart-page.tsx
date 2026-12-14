@@ -44,7 +44,7 @@ export function CartPage() {
               <Card key={product.id} className="gap-0 p-0">
                 <CardContent className="flex gap-4 p-4 sm:gap-6">
                   <Link to={`/products/${product.id}`} className="w-24 shrink-0 overflow-hidden rounded-lg bg-muted sm:w-32" aria-label={`View ${product.name}`}>
-                    <img src={product.image} alt={product.name} className="aspect-square h-full w-full object-cover" />
+                    <img src={product.image} alt={product.name} className="aspect-square h-full w-full object-cover saturate-50" />
                   </Link>
                   <div className="flex min-w-0 flex-1 flex-col justify-between gap-3">
                     <div>
