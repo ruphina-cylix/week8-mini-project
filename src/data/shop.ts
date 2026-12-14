@@ -1,0 +1,75 @@
+import type { Product } from '@/types/product'
+
+export const shop = {
+  name: 'Daybreak Coffee',
+  eyebrow: 'Coffee, ready when you are',
+  headline: 'Your favorite coffee, bottled for the day ahead.',
+  description: 'Smooth bottled coffee in familiar and playful flavors. Pick a bottle, fill your cart, and take the good part of your morning anywhere.',
+}
+
+// A local product catalog keeps this beginner project focused on frontend skills.
+export const products: Product[] = [
+  {
+    id: 'classic-latte',
+    name: 'Classic Latte',
+    category: 'Coffee & milk',
+    price: 120,
+    description: 'A mellow espresso and milk blend with a smooth finish. An easy everyday favorite, served chilled.',
+    image: '/products/classic-latte.svg',
+    sizeMl: 250,
+    badge: 'Bestseller',
+    stock: 20,
+  },
+  {
+    id: 'vanilla-bean',
+    name: 'Vanilla Bean',
+    category: 'Coffee & milk',
+    price: 135,
+    description: 'Creamy coffee with a gentle vanilla flavor. Sweet enough to feel special without taking over the coffee.',
+    image: '/products/vanilla-bean.svg',
+    sizeMl: 250,
+    stock: 20,
+  },
+  {
+    id: 'dark-mocha',
+    name: 'Dark Mocha',
+    category: 'Chocolate',
+    price: 140,
+    description: 'Bold coffee meets deep cocoa in a rich, refreshing bottle for chocolate lovers.',
+    image: '/products/dark-mocha.svg',
+    sizeMl: 250,
+    badge: 'Popular',
+    stock: 20,
+  },
+  {
+    id: 'salted-caramel',
+    name: 'Salted Caramel',
+    category: 'Coffee & milk',
+    price: 145,
+    description: 'Buttery caramel and a tiny pinch of salt make this chilled coffee taste like a treat.',
+    image: '/products/salted-caramel.svg',
+    sizeMl: 250,
+    stock: 20,
+  },
+  {
+    id: 'hazelnut',
+    name: 'Hazelnut',
+    category: 'Coffee & milk',
+    price: 140,
+    description: 'Toasty hazelnut notes bring a cozy twist to a smooth espresso and milk blend.',
+    image: '/products/hazelnut.svg',
+    sizeMl: 250,
+    badge: 'New',
+    stock: 20,
+  },
+  {
+    id: 'oat-latte',
+    name: 'Oat Milk Latte',
+    category: 'Plant-based',
+    price: 150,
+    description: 'Espresso and oat milk come together for a creamy, dairy-free coffee you can take anywhere.',
+    image: '/products/oat-latte.svg',
+    sizeMl: 250,
+    stock: 20,
+  },
+]
